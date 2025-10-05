@@ -4,6 +4,13 @@
   "Create your Nots & share  with your team": "أنشئ ملاحظاتك وشاركها مع فريقك",
   "for your daily Tasks sir reminders": "لتذكيرك بمهامك اليومية، يا سيدي",
   "with your team": "مع فريقك",
-  "Next":"Next"
+  "Next":"التالي",
+    "my_notes": "ملاحظاتي",
+  "add_note": "إضافة ملاحظة",
+  "title": "العنوان",
+  "content": "المحتوى",
+  "save": "حفظ",
+  "cancel": "إلغاء",
+  "select_date_time": "اختيار التاريخ والوقت"
  
 }

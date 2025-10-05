@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:carousel_slider/carousel_slider.dart';
-import 'package:notesproject/Nots.dart';
+//import 'package:notesproject/Nots.dart';
 import 'package:easy_localization/easy_localization.dart';
+import 'package:notesproject/views/home_page.dart';
 
 class Carousel extends StatefulWidget {
   const Carousel({super.key});
@@ -123,7 +124,7 @@ class _NotsState extends State<Carousel> {
                     onPressed: () {
                       Navigator.push(
                         context,
-                        MaterialPageRoute(builder: (context) => NotesPage()),
+                        MaterialPageRoute(builder: (context) => HomePage()),
                       );
                     },
                     style: ElevatedButton.styleFrom(

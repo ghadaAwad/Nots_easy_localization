@@ -4,6 +4,13 @@
   "Create your Nots & share  with your team": "Create your Nots & share  with your team",
   "for your daily Tasks sir reminders": "for your daily Tasks sir reminders",
   "with your team": "with your team",
-  "Next": "Next"
+  "Next": "Next",
+    "my_notes": "My Notes",
+  "add_note": "Add Note",
+  "title": "Title",
+  "content": "Content",
+  "save": "Save",
+  "cancel": "Cancel",
+  "select_date_time": "Select Date & Time"
 
 }
